@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-215617-4F59-PiPlusEIsTranscendental",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5460a742e2a64ed9da0969bb3b14a232b2bf12ca63243e4e372f25aafe539ec8",
+      "source": {
+        "revision": "70f54dbe50d410bc4da4663af4def60ce99d2483",
+        "path": "README.md",
+        "sha256": "3c6da69aaf36a44a73bf8010c79519e240b061ea2af4ad07c94df912fc29a9b9",
+        "authors": [
+          "David H. Bailey"
+        ],
+        "locator": "Preprint p. 1, abstract, the list of constants and the concluding sentence on the conjecture. The published version appeared in Mathematics of Computation 50 (1988), 275–281.",
+        "prior_credit": "Bailey records the conjecture and reports numerical tests from the Ferguson–Forcade algorithm. The first proposer is unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the real number $\\pi+e$ transcendental over $\\mathbb Q$? Equivalently, is every nonzero polynomial with rational coefficients nonzero when evaluated at $\\pi+e$?",
+          "title": "Transcendence of the Sum of Pi and e",
+          "value": "The target distinguishes the transcendence of this particular sum from finite-degree numerical tests."
+        },
+        "zh": {
+          "statement": "实数 $\\pi+e$ 在有理数域 $\\mathbb Q$ 上是否超越？等价地，任何非零有理系数多项式在 $\\pi+e$ 处取值是否都非零？",
+          "title": "圆周率与自然对数底数之和的超越性",
+          "value": "这个目标明确询问该和的超越性。有限次数的数值检验只提供个别范围内的证据。"
+        }
+      }
+    }
+  }
 }
